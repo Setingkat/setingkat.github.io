@@ -170,7 +170,7 @@
     const INITIAL_PORTFOLIO = [
       {
         id: 1,
-        title: "WPAP Portrait — Gerrard Way",
+        title: "WPAP Pop Art — Gerrard Way",
         category: "WPAP Art",
         client: "Koleksi Pribadi",
         year: "2026",
@@ -192,36 +192,36 @@
       },
       {
         id: 3,
-        title: "WPAP Pop Art — Classic Geometric",
+        title: "WPAP Pop Art — Hanni Pham",
         category: "WPAP Art",
-        client: "Komisi Klien",
-        year: "2026",
+        client: "Koleksi Pribadi",
+        year: "2025",
         tools: "Vector Polygon Workflow",
-        description: "Eksplorasi WPAP dengan pembagian faset cahaya dan bayangan yang presisi pada struktur wajah, mempertahankan kemiripan subjek secara akurat dalam balutan warna pop art.",
-        renderType: "wpap-2",
-        imageUrl: ""
+        description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
+        renderType: "wpap-1",
+        imageUrl: "/images/wpap/hanni.jpg"
       },
       {
         id: 4,
-        title: "Poster Kampanye — Minimalist Tech Expo",
-        category: "Branding & Event",
-        client: "Setingkat IT & Creative",
-        year: "2026",
-        tools: "Illustrator & Grid System",
-        description: "Poster bergaya Swiss-minimalist dengan aksen warna emerald dan oranye untuk acara pameran teknologi dan workshop perakitan PC.",
-        renderType: "poster-2",
-        imageUrl: ""
+        title: "WPAP Pop Art — Hanni Pham",
+        category: "WPAP Art",
+        client: "Koleksi Pribadi",
+        year: "2025",
+        tools: "Vector Polygon Workflow",
+        description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
+        renderType: "wpap-1",
+        imageUrl: "/images/wpap/hanni.jpg"
       },
       {
         id: 5,
-        title: "WPAP Portrait — Vibrant Pop Edition",
+        title: "WPAP Portrait — Lim Yoona",
         category: "WPAP Art",
         client: "Komisi Klien",
         year: "2026",
         tools: "Adobe Illustrator",
-        description: "Karya WPAP dengan kombinasi warna cerah dinamis dan detail faset wajah yang tajam untuk cetak bingkai.",
+        description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
         renderType: "wpap-1",
-        imageUrl: ""
+        imageUrl: "/images/wpap/yoona.jpg"
       },
       {
         id: 6,
@@ -447,15 +447,24 @@
                   <div className="absolute -inset-1 bg-gradient-to-r from-amber-500 via-pink-500 to-cyan-500 rounded-2xl blur opacity-30 dark:opacity-40"></div>
                   <div className="relative bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-3 shadow-xl dark:shadow-2xl">
                     <div className="aspect-[4/5] rounded-xl overflow-hidden bg-zinc-950">
-                      <WpapPortraitSVG variant={1} />
+                      {!heroImgError ? (
+                        <img
+                          src="/images/wpap/gerrard_way.jpg"
+                          alt="WPAP Portrait — Gerrard Way"
+                          onError={() => setHeroImgError(true)}
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <WpapPortraitSVG variant={1} />
+                      )}
                     </div>
                     <div className="pt-3 px-1 flex items-center justify-between">
                       <div>
                         <p className="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider">Featured WPAP</p>
-                        <p className="text-sm font-bold text-zinc-900 dark:text-white">Cyberpunk Vector Facet</p>
+                        <p className="text-sm font-bold text-zinc-900 dark:text-white">Gerrard Way</p>
                       </div>
                       <span className="text-xs px-2.5 py-1 rounded-md bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 font-medium">
-                        SVG / AI / PNG
+                        JPG / AI / PNG
                       </span>
                     </div>
                   </div>
