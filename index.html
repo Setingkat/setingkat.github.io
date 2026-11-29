@@ -177,7 +177,7 @@
         tools: "Adobe Illustrator",
         description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
         renderType: "wpap-1",
-        imageUrl: "/images/wpap/gerrard_way.jpg"
+        imageUrl: "./images/wpap/gerrard_way.jpg"
       },
       {
         id: 2,
@@ -188,7 +188,7 @@
         tools: "Adobe Illustrator",
         description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
         renderType: "wpap-1",
-        imageUrl: "/images/wpap/billy_joe.jpg"
+        imageUrl: "./images/wpap/billy_joe.jpg"
       },
       {
         id: 3,
@@ -199,7 +199,7 @@
         tools: "Vector Polygon Workflow",
         description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
         renderType: "wpap-1",
-        imageUrl: "/images/wpap/hanni.jpg"
+        imageUrl: "./images/wpap/hanni.jpg"
       },
       {
         id: 4,
@@ -210,7 +210,7 @@
         tools: "Vector Polygon Workflow",
         description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
         renderType: "wpap-1",
-        imageUrl: "/images/wpap/hanni.jpg"
+        imageUrl: "./images/wpap/hanni.jpg"
       },
       {
         id: 5,
@@ -221,7 +221,7 @@
         tools: "Adobe Illustrator",
         description: "Ilustrasi Wedha's Pop Art Portrait (WPAP) dengan komposisi bidang poligonal tajam tanpa kurva dan palet warna neon kontras tinggi. Cocok untuk cetak kanvas, kado eksklusif, maupun avatar branding.",
         renderType: "wpap-1",
-        imageUrl: "/images/wpap/yoona.jpg"
+        imageUrl: "./images/wpap/yoona.jpg"
       },
       {
         id: 6,
@@ -265,6 +265,7 @@
       const [isOrderModalOpen, setIsOrderModalOpen] = useState(false);
       const [isDark, setIsDark] = useState(false);
       const [showGoToTop, setShowGoToTop] = useState(false);
+      const [heroImgError, setHeroImgError] = useState(false);
 
       // State Scroll-Reveal Section "Wujudkan Ide Kamu"
       const [isGalleryVisible, setIsGalleryVisible] = useState(false);
@@ -449,7 +450,7 @@
                     <div className="aspect-[4/5] rounded-xl overflow-hidden bg-zinc-950">
                       {!heroImgError ? (
                         <img
-                          src="/images/wpap/gerrard_way.jpg"
+                          src="./images/wpap/gerrard_way.jpg"
                           alt="WPAP Portrait — Gerrard Way"
                           onError={() => setHeroImgError(true)}
                           className="w-full h-full object-cover"
